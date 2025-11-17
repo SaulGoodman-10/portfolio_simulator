@@ -1,0 +1,30 @@
+investments:
+    - nome: "iShares Core MSCI Europe UCITS ETF EUR (Acc)"
+      ticker: "SMEA"
+      quantita: 38
+      prezzo_acquisto: 90.81
+      tipo: "ETF"
+    - nome: "iShares MSCI EM UCITS ETF (Acc)"
+      ticker: "SEMA"
+      quantita: 78
+      prezzo_acquisto: 44.36
+      tipo: "ETF"
+    - nome: "Global X Ai Ucits Etf"
+      ticker: "AIQE"
+      quantita: 51
+      prezzo_acquisto: 19.608
+      tipo: "ETF"
+    - nome: "VanEck Quantum Computing UCITS ETF A"
+      ticker: "QNTM"
+      quantita: 47
+      prezzo_acquisto: 21.18
+      tipo: "ETF"
+    - nome: "Vaneck Defense Ucits Etf"
+      ticker: "DFNS"
+      quantita: 18
+      prezzo_acquisto: 52.69
+      tipo: "ETF"
+
+
+      
+
